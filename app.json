@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "Scholarship Matcher",
+    "slug": "scholarship-matcher",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#FBF3EA",
+    "splash": { "image": "./assets/splash.png", "resizeMode": "contain", "backgroundColor": "#FBF3EA" },
+    "platforms": ["web", "ios", "android"],
+    "web": { "bundler": "metro", "output": "single", "favicon": "./assets/favicon.png", "themeColor": "#1F4D3F", "name": "Scholarship Matcher", "shortName": "Scholarships" },
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.scholarshipmatcher.app" },
+    "android": { "package": "com.scholarshipmatcher.app", "adaptiveIcon": { "foregroundImage": "./assets/adaptive-icon.png", "backgroundColor": "#1F4D3F" } },
+    "plugins": ["expo-font"]
+  }
+}

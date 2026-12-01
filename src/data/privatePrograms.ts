@@ -1,0 +1,52 @@
+import { Scholarship } from '../types';
+import { STEM_MAJORS } from './options';
+
+/** Fictional examples for the public demo. The real program list is not included. */
+export const PRIVATE: Scholarship[] = [
+  {
+    id: 'example-private-stem',
+    name: 'Example STEM Scholarship',
+    provider: 'Example Foundation',
+    category: 'Private',
+    kind: 'scholarship',
+    levels: ['undergraduate', 'graduate'],
+    gpaMin: 3.3,
+    majors: STEM_MAJORS,
+    amountText: '$2,000 one time (example)',
+    amount: 2000,
+    deadline: 'Check the official site',
+    url: 'https://example.org/stem-scholarship',
+    notes: 'Fictional example for the public demo.',
+    dataStatus: 'program',
+  },
+  {
+    id: 'example-private-first-gen',
+    name: 'Example First-Generation Scholarship',
+    provider: 'Example Foundation',
+    category: 'Private',
+    kind: 'scholarship',
+    levels: ['undergraduate'],
+    requiresFirstGen: true,
+    amountText: '$1,500 one time (example)',
+    amount: 1500,
+    deadline: 'Check the official site',
+    url: 'https://example.org/first-gen-scholarship',
+    notes: 'Fictional example for the public demo.',
+    dataStatus: 'program',
+  },
+  {
+    id: 'example-fellowship-grad',
+    name: 'Example Graduate Research Fellowship',
+    provider: 'Example Research Council',
+    category: 'Fellowship',
+    kind: 'fellowship',
+    levels: ['graduate'],
+    gpaMin: 3.5,
+    amountText: 'Up to $20,000 per year (example)',
+    amount: 20000,
+    deadline: 'Check the official site',
+    url: 'https://example.org/grad-research-fellowship',
+    notes: 'Fictional example for the public demo.',
+    dataStatus: 'program',
+  },
+];
