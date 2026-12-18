@@ -215,7 +215,7 @@ export default function AuthScreen() {
 
               <Text style={s.privacy}>
                 We keep your name, email and the date you joined, so we know who has used Scholarship Matcher. Your GPA, income, assets, background and results
-                are used on your device to find matches and are never saved or sent anywhere. This is a research based project for educational purposes, not hosted publicly.
+                are used on your device to find matches and are never saved or sent anywhere.
               </Text>
             </FadeIn>
           </View>
